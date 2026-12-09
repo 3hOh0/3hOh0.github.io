@@ -107,10 +107,10 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     options:
-      theme: default
-      mode: both
+      theme: "carbon"
+      mode: "light"
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
